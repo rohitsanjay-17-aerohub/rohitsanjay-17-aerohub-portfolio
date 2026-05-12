@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohit Sanjay Ganesh - FPV Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1e1e1e;
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 2px solid #333;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #4CAF50;
+        }
+        p.subtitle {
+            color: #aaa;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section-title {
+            font-size: 2rem;
+            border-bottom: 1px solid #333;
+            padding-bottom: 0.5rem;
+            margin-top: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* Updated image and video styling to fix cropping */
+        .card img, .card video {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: contain; 
+            aspect-ratio: 16/9;  
+            background-color: #000; 
+        }
+
+        .card-content {
+            padding: 1rem;
+        }
+        .card-title {
+            font-size: 1.2rem;
+            margin: 0 0 0.5rem 0;
+            color: #4CAF50;
+        }
+        .card-desc {
+            font-size: 0.9rem;
+            color: #ccc;
+            margin: 0;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #1e1e1e;
+            margin-top: 3rem;
+            border-top: 1px solid #333;
+        }
+        a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Rohit Sanjay Ganesh</h1>
+        <p class="subtitle">FPV Technician & Hardware Builder Portfolio</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="section-title">Hardware Builds & Benchwork</div>
+        <div class="grid">
+            <div class="card">
+                <img src="20230716_153739.jpg" alt="Custom FPV Build on bench">
+                <div class="card-content">
+                    <h3 class="card-title">Custom 5-inch FPV Build</h3>
+                    <p class="card-desc">Showcasing clean motor-ESC wiring, rigid frame assembly, and DJI FPV system integration ready for field testing.</p>
+                </div>
+            </div>
+            <div class="card">
+                <video controls muted>
+                    <source src="20230701_175034.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="card-content">
+                    <h3 class="card-title">Hardware Inspection</h3>
+                    <p class="card-desc">Detailed view of flight controller stack mounting, 3D printed TPU parts, and overall build cleanliness.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-title">Flight Testing & Operations</div>
+        <div class="grid">
+            <div class="card">
+                <video controls muted>
+                    <source src="DJI_0997.MP4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="card-content">
+                    <h3 class="card-title">Long Range / Open Field Flight</h3>
+                    <p class="card-desc">Demonstrating stable, tuned flight characteristics and environmental spatial awareness during field operations.</p>
+                </div>
+            </div>
+            <div class="card">
+                <video controls muted>
+                    <source src="20231210_120602.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="card-content">
+                    <h3 class="card-title">Indoor Hover & Stability Test</h3>
+                    <p class="card-desc">Validating PID tuning, sensor noise reduction, and rock-solid hover stability in a confined space before full deployment.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Contact: <a href="mailto:rganes13@asu.edu">rganes13@asu.edu</a> | +1 (623) 265-1603</p>
+        <p><a href="https://www.linkedin.com/in/rohit-sanjay-g17" target="_blank">LinkedIn</a> | <a href="https://github.com/rohitsanjay-17-aerohub" target="_blank">GitHub</a></p>
+    </footer>
+
+</body>
+</html>
